@@ -49,7 +49,7 @@ A: Yes — can be run repeatedly for indefinite trial.
 
 **Monthly downloads:** 1.7m+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://connectinstruction.com/adobetrialreset)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://dllvcrun.com/adobetrialreset)
 
 ---
 
